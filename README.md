@@ -26,6 +26,18 @@ Essas informações servem de base para direcionar estratégias de marketing foc
 
 ![Dashboard Power BI - Cyclistic Bike-Share](images/dashboard.jpg)
 
+## Principais resultados e recomendações
+- **Volume vs. duração:** membros anuais (`member`) concentram a maior parte das viagens em todos os tipos de bicicleta, enquanto usuários casuais (`casual`) realizam trajetos com duração média maior (acima de 20 minutos, contra cerca de 12–13 minutos dos membros).
+- **Preferência de bicicleta:** as bicicletas elétricas (`electric_bike`) lideram o uso geral, seguidas pelas clássicas (`classic_bike`).
+- **Recomendações:**
+  1. Priorizar investimentos e disponibilidade em bicicletas elétricas.
+  2. Direcionar campanhas para usuários casuais de trajetos mais longos, mostrando a economia da assinatura anual.
+  3. Oferecer condições promocionais de adesão para estimular a conversão de casuais em membros.
+
+## Documentação Completa
+O relatório completo com a explicação do processo, imagens e recomendações está disponível em PDF:
+- [Documentação trabalho análise de dados das bikes (PDF)](./Documenta%C3%A7%C3%A3o%20trabalho%20analise%20de%20dados%20das%20bikes.pdf)
+
 ## Próximos passos (evolução do projeto)
-- Adicionar análises por **dia da semana** e **horário do dia** para identificar padrões de lazer vs. deslocamento diário.
-- Filtrar durações extremas/negativas e documentar as **3 recomendações finais** de marketing.
+- Adicionar análises por **dia da semana** e **horário de uso** para identificar padrões de lazer vs. deslocamento diário.
+- Filtrar durações extremas/negativas e aprimorar o layout visual do painel.
